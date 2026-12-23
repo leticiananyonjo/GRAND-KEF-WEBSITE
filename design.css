@@ -20,9 +20,12 @@
 .word h2{
     color: white;
     font-style: oblique;
+    font-size: 60px;
 }
 .word h3{
     color: orange;
+    font-size: 20px;
+     font-style: oblique;
 }
 nav a{
     text-decoration: none;
@@ -44,21 +47,34 @@ banner{
 }
 .bannertext{
     position: absolute;
-    top: 40%;
+    top: 70%;
     padding: 10px;
 }
 .bannertext h3{
-    color: orange;
+    font-family: plus jakarta sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #111827;
 }
 .bannertext h1{
-    color: white;
-    font-weight:bold;
-    font-weight: 900;
+    font-family: Playfair display;
+    font-size: 56px;
+    font-weight: bold;
+    color: #ffffff;
+}
+.bannertext h2{
+    font-family: jakarta;
+    font-size: 18px;
+    font-weight: 400;
+    color: #f3f4f6;
 }
 .bannertext button{
-    color: white;
-    background: orange;
+    color: #111827;
+    background: #f4b446;
     border-radius: 7px;
+    font-style: jakarta;
+    font-size: 15px;
+    font-weight: 600;
 }
 .ROOMS h1{
     color:rgb(25, 25, 46) ;
