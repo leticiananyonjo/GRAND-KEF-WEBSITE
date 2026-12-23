@@ -1,0 +1,114 @@
+*{
+    line-height: 1.5;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.logo{
+    background: rgb(25, 25, 46);
+    padding: 10px;
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+
+}
+.link{
+    display: flex;
+}
+.word h2{
+    color: white;
+    font-style: oblique;
+}
+.word h3{
+    color: orange;
+}
+nav a{
+    text-decoration: none;
+     gap: 3px;
+     padding: 5px;  
+    color: white;
+}
+nav a button{
+background:orange ;
+color: white;
+border-radius: 7px;
+}
+banner{
+    position: relative;
+}
+.banner img{
+    max-width: 100%;
+    height: auto;
+}
+.bannertext{
+    position: absolute;
+    top: 40%;
+    padding: 10px;
+}
+.bannertext h3{
+    color: orange;
+}
+.bannertext h1{
+    color: white;
+    font-weight:bold;
+    font-weight: 900;
+}
+.bannertext button{
+    color: white;
+    background: orange;
+    border-radius: 7px;
+}
+.ROOMS h1{
+    color:rgb(25, 25, 46) ;
+    font-weight: bold;
+    text-align: center;
+    font-style: inherit;
+}
+.ROOMS p{
+    color:rgb(25, 25, 46) ;
+    text-align: center;
+}
+.last button{
+color: white;
+background:rgb(25, 25, 46)  ;
+border-radius: 5px;
+white-space: nowrap;
+}
+.images{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    padding: 0 20px;
+}
+.images img{
+width: 100%;
+height: 200px;
+aspect-ratio: 16/9;
+/* text-align: center; */
+
+}
+.room h2, p{
+    margin-left: 15px;
+
+}
+.last{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+.last p{
+    color: orange;
+    margin: 0;
+    white-space: nowrap;
+    font-size:14px ;
+}
+.images{
+    margin-right: 40px;
+}
+
+
+
